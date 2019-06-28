@@ -1,0 +1,8 @@
+Welcome to the boot-repair-install wiki!
+To install from ppa on ubuntu:
+sudo add-apt-repository ppa:yannubuntu/boot-repair
+(hit enter when prompted)
+sudo apt update
+sudo apt install boot-repair -y
+(then to launch)
+sudo boot-repair
